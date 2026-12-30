@@ -1,13 +1,103 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GitHub Pages</title>
+<meta charset="utf-8">
+<title>Gabriel | gazimba</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Site do Gabriel (gazimba no GitHub): Pixelamia, Radar Local, Gazimba e outros projetos com React, Node e TypeScript.">
+<meta name="theme-color" content="#8fd3ea">
+<link rel="canonical" href="https://gazimba.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://gazimba.github.io/">
+<meta property="og:title" content="Gabriel | gazimba">
+<meta property="og:description" content="Sites, ferramentas para jogos e o que mais der vontade de criar.">
+<meta property="og:image" content="https://gazimba.github.io/img/capa.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icone.png">
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="stylesheet" href="estilo.css">
+<script src="cena.js" defer></script>
 </head>
 <body>
-    <h1>Olá</h1>
-    <script src="script.js"></script>
+
+<header class="abertura" id="inicio">
+  <nav aria-label="Principal">
+    <a class="marca" href="#inicio">gazimba</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="https://github.com/gazimba">GitHub</a>
+  </nav>
+  <div class="ola">
+    <h1>Oi, eu sou o Gabriel.</h1>
+    <p>Crio sites com React e Node, ferramentas para jogos e o que mais der vontade de testar.</p>
+  </div>
+  <div class="cena" id="cena">
+    <div class="ator lanterna"></div>
+    <div class="ator banco"></div>
+    <div class="ator cavaleiro"></div>
+    <button class="ator maga" id="maga" type="button" aria-label="Pedir para a maga lançar uma bola de fogo"></button>
+    <div class="ator aventureira" id="aventureira"></div>
+  </div>
+</header>
+
+<main id="projetos">
+  <p class="legenda">Clique no chão para ela andar e na maga para ver fogo. Os personagens foram feitos na Pixelamia, o projeto logo abaixo.</p>
+
+  <section class="faixa pixelamia">
+    <div class="texto">
+      <h2><img src="img/pixelamia-logo.webp" width="764" height="192" alt="Pixelamia"></h2>
+      <p class="chamada">Descreva em português e receba a arte do seu jogo.</p>
+      <p>Um programa grátis e de código aberto que desenha e anima personagens, objetos e magias no seu próprio computador. Está em versão de testes, para Windows com placa de vídeo NVIDIA.</p>
+      <p class="acoes"><a class="botao" href="https://gazimba.github.io/pixelamia/">Conhecer a Pixelamia</a><a href="https://github.com/gazimba/pixelamia">Ver o código</a></p>
+    </div>
+    <div class="trio">
+      <img src="img/elfa.webp" width="640" height="640" loading="lazy" alt="Elfa ruiva desenhada pela Pixelamia, de frente, de lado e de costas">
+      <img src="img/mago.webp" width="640" height="640" loading="lazy" alt="Mago de túnica azul desenhado pela Pixelamia, de frente, de lado e de costas">
+    </div>
+  </section>
+
+  <section class="faixa radar">
+    <img class="tela" src="img/radar-local.webp" width="1350" height="960" loading="lazy" alt="Tela inicial do Radar Local, com a escolha da cidade">
+    <div class="texto">
+      <h2>Radar Local</h2>
+      <p class="chamada">Um guia para descobrir o que há em cada cidade.</p>
+      <p>Reúne pontos turísticos, eventos, hotéis e restaurantes. Quem se cadastra pode comentar e sugerir lugares. Feito com React no site e Node com PostgreSQL na API.</p>
+      <p class="acoes"><a class="botao" href="https://radar-local-beta.vercel.app">Abrir o Radar Local</a><a href="https://github.com/gazimba/radar-local">Código do site</a><a href="https://github.com/gazimba/api-radar-local">Código da API</a></p>
+    </div>
+  </section>
+
+  <section class="faixa promo">
+    <div class="texto">
+      <h2><img src="img/gazimba-logo.svg" alt="Gazimba" width="420"></h2>
+      <p class="chamada">Promoções de games e tecnologia, só de lojas confiáveis.</p>
+      <p>Um site de ofertas com histórico de preços e um canal no Telegram. Ainda estou construindo: o endereço aparece aqui quando abrir.</p>
+    </div>
+    <img class="gamba" src="img/gamba.webp" width="690" height="700" loading="lazy" alt="Gambá, mascote do Gazimba, mordendo um cupom de desconto">
+  </section>
+
+  <section class="faixa estudos">
+    <div>
+      <h2>Feitos estudando</h2>
+      <p>Projetos menores, de cursos e desafios. O código de todos está aberto.</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/gazimba/adivinha-palavras">Adivinha palavras</a><span>Jogo de adivinhação em React</span></li>
+      <li><a href="https://github.com/gazimba/refund-front-end">Refund</a><span>Pedidos de reembolso em React, com <a href="https://github.com/gazimba/refund-back-end">API em Node</a></span></li>
+      <li><a href="https://github.com/gazimba/nlw-connect-reactjs-2025">NLW Connect</a><span>Evento da Rocketseat, em React, com <a href="https://github.com/gazimba/nlw-connect-node-2025">API em Node</a></span></li>
+      <li><a href="https://github.com/gazimba/todo-list">Lista de tarefas</a><span>React e TypeScript</span></li>
+      <li><a href="https://github.com/gazimba/ProjetoLocalTuristicoRocketseat">Local turístico</a><span>Página em HTML e CSS</span></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="faixa sobre" id="sobre">
+  <div>
+    <h2>Sobre mim</h2>
+    <p>Estudo Sistemas de Informação e a maior parte do que faço é com React, Node e TypeScript. Nas horas vagas, jogo videogame.</p>
+  </div>
+  <p class="acoes"><a class="botao" href="https://linkedin.com/in/gabrielb3rnardo">Falar comigo no LinkedIn</a><a href="https://github.com/gazimba">Ver tudo no GitHub</a></p>
+</footer>
+
 </body>
 </html>
